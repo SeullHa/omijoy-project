@@ -283,3 +283,9 @@ omijoy-backend/
             ├── static/
             └── templates/
 ```
+
+## 🔗 Original Repositories
+
+- [Frontend Repository](https://github.com/Team-OMIJA/omijoy_frontend)
+- [Backend Repository](https://github.com/Team-OMIJA/omijoy_backend)
+- [Team Organization](https://github.com/Team-OMIJA)
